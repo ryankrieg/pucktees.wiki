@@ -1,4 +1,4 @@
-Welcome to the pucktees wiki!
+# Welcome to the pucktees wiki!
 
 Timber: https://shopify.github.io/Timber/
 
