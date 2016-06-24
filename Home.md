@@ -1,4 +1,4 @@
-# Welcome to the pucktees wiki!
+# Puck Tees - Shopify
 
 Timber: https://shopify.github.io/Timber/
 
